@@ -6,6 +6,8 @@
 
 ## Overview
 
+Use the shared `skills/novel-writing/references/style/profile.md` for the series bible’s narrative voice and the sample passed to the current slice.
+
 Build only the planning layer needed to keep a long Korean fiction project coherent across many chapters. Prefer reusable working documents over lore essays, and prefer recovery packages over bare issue lists when the project already exists.
 
 Use `series-qa` when the user wants report-only QA: ranked findings, severity, regression checking, or a diagnostic report that should not rebuild the project.

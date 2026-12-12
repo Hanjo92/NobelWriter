@@ -66,7 +66,9 @@ Check narration for:
 - paragraph rhythm that drags because every sentence carries equal weight
 - genre mismatch in texture, distance, or emotional framing
 
-If a sentence feels meaning-first, rebuild it from image, pressure, or viewpoint rather than line-editing the surface.
+Read these signs in the context of the author’s chosen voice. In a retrospective letter, a narrator may name the feeling first and spend the rest of the sentence revising that judgment. Preserve that movement when polishing. If the explanation has no such function, rebuild the sentence from image, pressure, or viewpoint.
+
+For an established voice, compare the polished opening and a later turn of the scene with the applicable source passage. Use [문체 변화 판단하기](style/revision.md) if polishing erased a characteristic rhythm or introduced an unexplained narrator.
 
 ## 6. Compare Stage Separation
 

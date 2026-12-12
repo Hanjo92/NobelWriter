@@ -296,6 +296,10 @@ When the user brings existing chapters, notes, or mixed canon:
 
 Do not quietly invent canon to hide uncertainty. If the manuscript is the authority, derive from it before proposing new structure.
 
+For an existing series slice or recovery plan, use [이전 회차의 설정과 복선 찾기](../novel-writing/references/story-recall.md) to locate past evidence and setups due in the selected window. Carry verified constraints and the intended hold, reinforcement, or return into the existing slice packet.
+
+When planning a series bible, capture the author’s narrative style and its scope using [작품의 서술 문체 잡기](../novel-writing/references/style/profile.md). In slice planning, carry the relevant source passage and any local exception in the current beat sheet. In recovery, identify the affected passage and the applicable baseline in the recovery artifact.
+
 ## Use Stable Documents
 
 Every longform design artifact should answer one question cleanly:

@@ -29,6 +29,10 @@ When invoked by `series-completion-loop` in `qa_review`, treat `current_batch_st
 
 Do not update `state/runtime.yaml`, `state/handoff.md`, ledgers, planning artifacts, or manuscripts. Return a QA artifact the orchestrator can use to update state.
 
+For a suspected continuity, POV knowledge, or payoff break, use [이전 회차의 설정과 복선 찾기](../novel-writing/references/story-recall.md) with the chapter containing the disputed line. Compare the earlier source scene and the audited scene before recording a finding. Record missing evidence as an uncertainty.
+
+For a manuscript that reads as if the narrator changed, use [문체 변화 판단하기](../novel-writing/references/style/revision.md). Cite a comparable baseline and the disputed passage. Test intentional variation before routing any repair.
+
 ## Choose The Audit Mode
 
 Match the depth of the audit to the user's real need:

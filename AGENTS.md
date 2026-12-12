@@ -25,6 +25,8 @@ For `novel-writing` tasks, use only the smallest relevant subset of:
 - `skills/novel-writing/references/templates.md`
 - `skills/novel-writing/references/workflow.md`
 - `skills/novel-writing/references/korean-prose.md`
+- `skills/novel-writing/references/style/profile.md` for work-specific narration, sample passages, and scoped changes
+- `skills/novel-writing/references/style/revision.md` for carrying that voice through revision and QA
 - `skills/novel-writing/references/genre-audience-samples.md`
 - `skills/novel-writing/references/dialogue-tone-transforms.md`
 - `skills/novel-writing/references/prompt-selection-matrix.md`

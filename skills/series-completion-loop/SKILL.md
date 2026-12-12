@@ -1,6 +1,6 @@
 ---
 name: series-completion-loop
-description: Use when a Korean long-form project already has an explicit projects/<series-slug>/ runtime and must progress safely across sessions, automation runs, approval gates, QA recovery, or bounded 3~5화 batches.
+description: Use when a Korean long-form project already has a selected runtime under projects/ and must progress safely across sessions, automation runs, approval gates, QA recovery, or bounded 3~5화 batches.
 ---
 
 # Series Completion Loop
@@ -40,6 +40,10 @@ When delegating, pass only the current batch context:
 The specialist owns the domain work product for the current state. The orchestrator may update only runtime, handoff, and artifact pointers afterward; it must not rewrite specialist output except to persist the returned artifact as-is.
 
 Scope every delegated task to `current_batch_start` through `current_batch_end`. Do not include future-slice material. Before and after each handoff, verify that `state/active-slice.yaml` still matches the current manuscript batch. If the batch boundary moved or next-slice work was pulled forward, stop at `blocked` or re-enter from the last valid boundary.
+
+When a handoff depends on earlier canon or an open setup, pass the verified source locations, POV knowledge boundary, and unresolved question from [이전 회차의 설정과 복선 찾기](../novel-writing/references/story-recall.md) in the existing notes. Keep the accepted active slice and its constraints in the handoff even when search results are empty.
+
+For prose handoffs, carry the applicable narrative style, source location and any scoped change in the existing notes. Preserve the long-term reference when passing consecutive batches. After the first accepted batch, carry a representative passage if the original brief had no manuscript sample. See [작품의 서술 문체 잡기](../novel-writing/references/style/profile.md).
 
 ## Specialist Return Validation
 Before updating `state/runtime.yaml`, `state/handoff.md`, or any artifact pointer after a specialist handoff, verify the returned evidence matches the current state and batch.

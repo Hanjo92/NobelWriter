@@ -30,7 +30,7 @@ Use these defaults so the skill remains executable for lightweight models:
 - chapter target length: 5000~6000 characters including spaces
 - project scale for longform/web novels: 150~200 chapters
 - POV: keep the user's POV if given; otherwise default to `3인칭 제한시점`
-- tone: contemporary commercial Korean fiction matched to the requested genre
+- tone: use the author’s stated intent and the work’s established voice before falling back to genre defaults
 - assumption policy: prefer the smallest assumption set that does not distort the user's premise
 
 If the environment supports file writing, save stage files.
@@ -41,6 +41,8 @@ If the environment does not support file writing, still perform the same interna
 - 원본: `skills/novel-writing/SKILL.md`
 
 ## Overview
+
+Use the shared `skills/novel-writing/references/style/profile.md` to select a work-specific narration sample and `skills/novel-writing/references/style/revision.md` to check the finished scene against it.
 
 Use this skill to turn a rough fiction idea into a workable Korean-language story package, produce chapter-ready scene plans, draft narration-led manuscript prose with controlled assumptions, and revise it in deliberate passes.
 

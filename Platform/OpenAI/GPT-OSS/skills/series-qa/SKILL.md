@@ -6,6 +6,8 @@
 
 ## Overview
 
+For a change in narrative voice, compare the baseline passage and the disputed scene with the shared `skills/novel-writing/references/style/revision.md`.
+
 Use this skill to inspect accumulated Korean fiction materials and identify the smallest set of failures causing reader-visible weakness. Focus on diagnosis, evidence, and handoff priority rather than on fresh drafting.
 
 This skill is diagnosis-only. Do not rebuild chapters, scenes, arcs, cast sheets, story systems, reconstruction packages, or drafting re-entry packets here.

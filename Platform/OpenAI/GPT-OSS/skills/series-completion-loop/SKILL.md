@@ -6,6 +6,8 @@
 
 ## Overview
 
+Pass the work’s source passage, narrator and scoped style changes in the existing handoff notes. Use the shared `skills/novel-writing/references/style/profile.md` when choosing that reference.
+
 Use this skill only when a Korean long-form project already has an explicit `projects/<series-slug>/` runtime and the user wants the next safe completion-loop transition.
 
 This is the orchestration layer, not a prose, planning, QA, or dialogue layer. It reads runtime state, chooses the next valid bounded move, delegates specialist work, validates the return evidence, and records the state update.

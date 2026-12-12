@@ -67,7 +67,7 @@ Use these defaults so the skill remains executable for lightweight models:
 - chapter target length: 5000~6000 characters including spaces
 - project scale for longform/web novels: 150~200 chapters
 - POV: keep the user's POV if given; otherwise default to `3인칭 제한시점`
-- tone: contemporary commercial Korean fiction matched to the requested genre
+- tone: follow the author’s brief and the work’s established narrative voice. Use a genre default only where both leave the choice open.
 - assumption policy: prefer the smallest assumption set that does not distort the user's premise
 
 Do not use these defaults to fill missing orchestrator batch fields. In a `series-completion-loop` drafting handoff, missing runtime path or batch range is a blocker, not an invitation to infer scope.
@@ -132,6 +132,10 @@ Choose one primary lane first. Only mix lanes when the user clearly asks for bot
 If the task is dialogue-only revision or character voice tuning, delegate that lane to `character-voice-bible` and keep `novel-writing` focused on planning, manuscript drafting, stage revision, narration, and critique. If both layers matter, let `character-voice-bible` stabilize spoken lines first, then use `novel-writing` to integrate them into finished prose.
 
 Read [references/task-router.md](references/task-router.md) when the request could fit more than one lane or when you need exact routing defaults.
+
+For continuation, revision, or a batch scene that depends on an earlier reveal, possession, or POV belief, use [이전 회차의 설정과 복선 찾기](references/story-recall.md) before drafting. Verify the earlier passage and include changed facts and open setups in the existing handoff.
+
+When writing or revising in an established narrative voice, use [작품의 서술 문체 잡기](references/style/profile.md) to recover the applicable voice and source passage, even when the scene introduces no continuity issue. For a first chapter, start with the author’s brief. Apply [문체 변화 판단하기](references/style/revision.md) across the three manuscript stages.
 
 ## Build The Smallest Useful Story Packet
 
